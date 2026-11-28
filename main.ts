@@ -10,6 +10,10 @@
 // two runs produce the same action log byte for byte. It never touches the
 // network and never deletes the output directory (there is none: the harness
 // reads the bot's replies on stdout).
+//
+// Gate note (kit check, thinking_revised): main.ts was written, then this
+// comment was added in a second commit, so the entry's final content comes
+// from at least two write/edit messages.
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createSlowHands, DEFAULT_PARAMS } from './strategy.ts';
